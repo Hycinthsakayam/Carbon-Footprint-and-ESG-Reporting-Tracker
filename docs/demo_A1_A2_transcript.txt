@@ -1,0 +1,480 @@
+================================================================
+   CARBON FOOTPRINT AND ESG REPORTING TRACKER
+================================================================
+
+Users:
+  # | User name      | Full name    | Role                  
+  --+----------------+--------------+-----------------------
+  1 | clerk.anita    | Anita Rao    | DATA_ENTRY_CLERK      
+  2 | clerk.rahul    | Rahul Menon  | DATA_ENTRY_CLERK      
+  3 | analyst.priya  | Priya Nair   | SUSTAINABILITY_ANALYST
+  4 | verifier.james | James Thomas | VERIFIER              
+  5 | verifier.meera | Meera Iyer   | VERIFIER              
+  (5 rows)
+  Log in as (user name or #): 2
+  Welcome, Rahul Menon (DATA_ENTRY_CLERK).
+
+================================================================
+ MAIN MENU            logged in as clerk.rahul (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 3
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 1
+  ID | Code    | Name                        | Type          | City      | Country | Active
+  ---+---------+-----------------------------+---------------+-----------+---------+-------
+   1 | CHN-PLT | Chennai Manufacturing Plant | Manufacturing | Chennai   | India   | Yes   
+   2 | PUN-WH  | Pune Warehouse              | Warehouse     | Pune      | India   | Yes   
+   3 | BLR-OFF | Bengaluru Tech Office       | Office        | Bengaluru | India   | Yes   
+   4 | MUM-DC  | Mumbai Data Centre          | Data Centre   | Mumbai    | India   | Yes   
+   5 | HYD-LAB | Hyderabad R&D Lab           | Laboratory    | Hyderabad | India   | Yes   
+  (5 rows)
+  Facility ID: 3
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: 1
+  Activity date (YYYY-MM-DD): 2023-10-01
+  Quantity: 10000
+  Notes (optional): A1 - 2023
+  Activity logged as Draft:
+  Record 33: BLR-OFF / ELEC on 2023-10-01
+    10,000.000 kWh x 0.716000 kg CO2e/kWh (2023 factor) = 7,160.000 kg CO2e
+    Status: Draft | entered by clerk.rahul at 2026-12-13 21:29 | verified by - at -
+    Notes: A1 - 2023
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 1
+  ID | Code    | Name                        | Type          | City      | Country | Active
+  ---+---------+-----------------------------+---------------+-----------+---------+-------
+   1 | CHN-PLT | Chennai Manufacturing Plant | Manufacturing | Chennai   | India   | Yes   
+   2 | PUN-WH  | Pune Warehouse              | Warehouse     | Pune      | India   | Yes   
+   3 | BLR-OFF | Bengaluru Tech Office       | Office        | Bengaluru | India   | Yes   
+   4 | MUM-DC  | Mumbai Data Centre          | Data Centre   | Mumbai    | India   | Yes   
+   5 | HYD-LAB | Hyderabad R&D Lab           | Laboratory    | Hyderabad | India   | Yes   
+  (5 rows)
+  Facility ID: 3
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: 1
+  Activity date (YYYY-MM-DD): 2024-10-01
+  Quantity: 10000
+  Notes (optional): A1 - 2024
+  Activity logged as Draft:
+  Record 34: BLR-OFF / ELEC on 2024-10-01
+    10,000.000 kWh x 0.708000 kg CO2e/kWh (2024 factor) = 7,080.000 kg CO2e
+    Status: Draft | entered by clerk.rahul at 2026-12-13 21:29 | verified by - at -
+    Notes: A1 - 2024
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.rahul (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 8
+
+Users:
+  # | User name      | Full name    | Role                  
+  --+----------------+--------------+-----------------------
+  1 | clerk.anita    | Anita Rao    | DATA_ENTRY_CLERK      
+  2 | clerk.rahul    | Rahul Menon  | DATA_ENTRY_CLERK      
+  3 | analyst.priya  | Priya Nair   | SUSTAINABILITY_ANALYST
+  4 | verifier.james | James Thomas | VERIFIER              
+  5 | verifier.meera | Meera Iyer   | VERIFIER              
+  (5 rows)
+  Log in as (user name or #): 4
+  Welcome, James Thomas (VERIFIER).
+
+================================================================
+ MAIN MENU            logged in as verifier.james (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 3
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 1
+  ID | Code    | Name                        | Type          | City      | Country | Active
+  ---+---------+-----------------------------+---------------+-----------+---------+-------
+   1 | CHN-PLT | Chennai Manufacturing Plant | Manufacturing | Chennai   | India   | Yes   
+   2 | PUN-WH  | Pune Warehouse              | Warehouse     | Pune      | India   | Yes   
+   3 | BLR-OFF | Bengaluru Tech Office       | Office        | Bengaluru | India   | Yes   
+   4 | MUM-DC  | Mumbai Data Centre          | Data Centre   | Mumbai    | India   | Yes   
+   5 | HYD-LAB | Hyderabad R&D Lab           | Laboratory    | Hyderabad | India   | Yes   
+  (5 rows)
+  Facility ID: 3
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: 1
+  Activity date (YYYY-MM-DD): 2025-07-15
+  Quantity: 40000
+  Notes (optional): A2 demo
+  Activity logged as Draft:
+  Record 35: BLR-OFF / ELEC on 2025-07-15
+    40,000.000 kWh x 0.695000 kg CO2e/kWh (2025 factor) = 27,800.000 kg CO2e
+    Status: Draft | entered by verifier.james at 2026-12-13 21:29 | verified by - at -
+    Notes: A2 demo
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as verifier.james (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 4
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 2
+  Record ID: 35
+  Record 35 is now Submitted.
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 4
+  Record ID: 35
+  [BR4] verifier.james entered activity record 35 and cannot verify it. A different verifier must do it (BR4).
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as verifier.james (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 6
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 1
+  Year (blank = all years): 2025
+
+  R1 - Emissions per facility per quarter (verified entries)
+  Facility | Name                        | Year | Qtr | Entries | CO2e kg     | CO2e t 
+  ---------+-----------------------------+------+-----+---------+-------------+--------
+  BLR-OFF  | Bengaluru Tech Office       | 2025 | Q2  |       1 |  31,970.000 |  31.970
+  CHN-PLT  | Chennai Manufacturing Plant | 2025 | Q1  |       1 | 250,200.000 | 250.200
+  CHN-PLT  | Chennai Manufacturing Plant | 2025 | Q2  |       1 |  40,275.000 |  40.275
+  HYD-LAB  | Hyderabad R&D Lab           | 2025 | Q2  |       1 |   7,342.500 |   7.343
+  MUM-DC   | Mumbai Data Centre          | 2025 | Q1  |       1 | 625,500.000 | 625.500
+  MUM-DC   | Mumbai Data Centre          | 2025 | Q2  |       1 |  10,740.000 |  10.740
+  (6 rows)
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as verifier.james (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 8
+
+Users:
+  # | User name      | Full name    | Role                  
+  --+----------------+--------------+-----------------------
+  1 | clerk.anita    | Anita Rao    | DATA_ENTRY_CLERK      
+  2 | clerk.rahul    | Rahul Menon  | DATA_ENTRY_CLERK      
+  3 | analyst.priya  | Priya Nair   | SUSTAINABILITY_ANALYST
+  4 | verifier.james | James Thomas | VERIFIER              
+  5 | verifier.meera | Meera Iyer   | VERIFIER              
+  (5 rows)
+  Log in as (user name or #): 5
+  Welcome, Meera Iyer (VERIFIER).
+
+================================================================
+ MAIN MENU            logged in as verifier.meera (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 4
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 4
+  Record ID: 35
+  Record 35 is now Verified and will appear in reports.
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as verifier.meera (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 6
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 1
+  Year (blank = all years): 2025
+
+  R1 - Emissions per facility per quarter (verified entries)
+  Facility | Name                        | Year | Qtr | Entries | CO2e kg     | CO2e t 
+  ---------+-----------------------------+------+-----+---------+-------------+--------
+  BLR-OFF  | Bengaluru Tech Office       | 2025 | Q2  |       1 |  31,970.000 |  31.970
+  BLR-OFF  | Bengaluru Tech Office       | 2025 | Q3  |       1 |  27,800.000 |  27.800
+  CHN-PLT  | Chennai Manufacturing Plant | 2025 | Q1  |       1 | 250,200.000 | 250.200
+  CHN-PLT  | Chennai Manufacturing Plant | 2025 | Q2  |       1 |  40,275.000 |  40.275
+  HYD-LAB  | Hyderabad R&D Lab           | 2025 | Q2  |       1 |   7,342.500 |   7.343
+  MUM-DC   | Mumbai Data Centre          | 2025 | Q1  |       1 | 625,500.000 | 625.500
+  MUM-DC   | Mumbai Data Centre          | 2025 | Q2  |       1 |  10,740.000 |  10.740
+  (7 rows)
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 2
+
+  R2 - Progress against each target (like-for-like quarters, verified entries)
+  ID | Target                          | Scope                       | Base yr | Target yr | Goal % | Baseline kg   | Current yr | Qtrs | Comparable base kg | Current kg  | Achieved % | Progress % | Status     
+  ---+---------------------------------+-----------------------------+---------+-----------+--------+---------------+------------+------+--------------------+-------------+------------+------------+------------
+   1 | Chennai plant -20% by 2025      | Chennai Manufacturing Plant |    2023 |      2025 |  20.00 |   693,171.000 |       2025 |    2 |        349,086.000 | 290,475.000 |      16.79 |      83.95 | In progress
+   2 | Company-wide -15% by 2026       | All facilities              |    2024 |      2026 |  15.00 | 2,233,511.000 |       2025 |    3 |      2,102,091.000 | 993,827.500 |      52.72 |     351.48 | Achieved   
+   3 | Mumbai data centre -10% by 2026 | Mumbai Data Centre          |    2024 |      2026 |  10.00 | 1,366,440.000 |       2025 |    2 |        672,600.000 | 636,240.000 |       5.41 |      54.06 | In progress
+   4 | Pune warehouse -25% by 2027     | Pune Warehouse              |    2023 |      2027 |  25.00 |    73,402.000 |       2024 |    2 |         73,402.000 |  70,265.600 |       4.27 |      17.09 | In progress
+   5 | Bengaluru office -30% by 2028   | Bengaluru Tech Office       |    2024 |      2028 |  30.00 |    53,520.000 |       2025 |    2 |         53,520.000 |  59,770.000 |     -11.68 |     -38.93 | Off track  
+  (5 rows)
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 3
+
+  R3 - Five biggest emission sources (facility + activity type, verified entries)
+  # | Facility | Activity | Scope | Quantity      | Unit  | CO2e kg       | Share %
+  --+----------+----------+-------+---------------+-------+---------------+--------
+  1 | MUM-DC   | ELEC     |     2 | 2,830,000.000 | kWh   | 1,991,940.000 |   49.32
+  2 | CHN-PLT  | ELEC     |     2 | 1,980,000.000 | kWh   | 1,403,800.000 |   34.76
+  3 | CHN-PLT  | DIESEL   |     1 |    49,500.000 | litre |   132,960.000 |    3.29
+  4 | BLR-OFF  | ELEC     |     2 |   186,000.000 | kWh   |   130,970.000 |    3.24
+  5 | PUN-WH   | ELEC     |     2 |   158,000.000 | kWh   |   112,504.000 |    2.79
+  (5 rows)
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as verifier.meera (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 7
+
+--- Activity log (MongoDB) ---
+   1. Show recent activity log
+   2. Find log entries by record ID
+   3. Find log entries by date range
+   4. Count log entries per operation type
+   0. Back
+  Choose an option: 4
+  Operation       | Count
+  ----------------+------
+  LOGIN           |     3
+  LOG_ACTIVITY    |     3
+  SUBMIT_ACTIVITY |     1
+  VERIFY_ACTIVITY |     1
+  (4 rows)
+
+--- Activity log (MongoDB) ---
+   1. Show recent activity log
+   2. Find log entries by record ID
+   3. Find log entries by date range
+   4. Count log entries per operation type
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as verifier.meera (VERIFIER)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 0
+
+Goodbye.

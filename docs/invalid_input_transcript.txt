@@ -1,0 +1,442 @@
+================================================================
+   CARBON FOOTPRINT AND ESG REPORTING TRACKER
+================================================================
+
+Users:
+  # | User name      | Full name    | Role                  
+  --+----------------+--------------+-----------------------
+  1 | clerk.anita    | Anita Rao    | DATA_ENTRY_CLERK      
+  2 | clerk.rahul    | Rahul Menon  | DATA_ENTRY_CLERK      
+  3 | analyst.priya  | Priya Nair   | SUSTAINABILITY_ANALYST
+  4 | verifier.james | James Thomas | VERIFIER              
+  5 | verifier.meera | Meera Iyer   | VERIFIER              
+  (5 rows)
+  Log in as (user name or #): nobody
+  [Not found] User with user name nobody was not found.
+
+Users:
+  # | User name      | Full name    | Role                  
+  --+----------------+--------------+-----------------------
+  1 | clerk.anita    | Anita Rao    | DATA_ENTRY_CLERK      
+  2 | clerk.rahul    | Rahul Menon  | DATA_ENTRY_CLERK      
+  3 | analyst.priya  | Priya Nair   | SUSTAINABILITY_ANALYST
+  4 | verifier.james | James Thomas | VERIFIER              
+  5 | verifier.meera | Meera Iyer   | VERIFIER              
+  (5 rows)
+  Log in as (user name or #): 99
+  [Not found] User with number 99 was not found.
+
+Users:
+  # | User name      | Full name    | Role                  
+  --+----------------+--------------+-----------------------
+  1 | clerk.anita    | Anita Rao    | DATA_ENTRY_CLERK      
+  2 | clerk.rahul    | Rahul Menon  | DATA_ENTRY_CLERK      
+  3 | analyst.priya  | Priya Nair   | SUSTAINABILITY_ANALYST
+  4 | verifier.james | James Thomas | VERIFIER              
+  5 | verifier.meera | Meera Iyer   | VERIFIER              
+  (5 rows)
+  Log in as (user name or #): 1
+  Welcome, Anita Rao (DATA_ENTRY_CLERK).
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: abc
+  Please choose one of the listed numbers.
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 1
+
+--- Facilities and activity types (FR1) ---
+   1. List facilities
+   2. Add facility
+   3. Update facility
+   4. Delete facility
+   5. List activity types
+   6. Add activity type
+   7. Update activity type
+   8. Delete activity type
+   0. Back
+  Choose an option: 2
+  Facility code (e.g. DEL-OFF): 
+  Facility name: 
+  Facility type (Office, Plant, ...): 
+  City: 
+  Country: 
+  [Invalid input] Facility code cannot be empty.
+
+--- Facilities and activity types (FR1) ---
+   1. List facilities
+   2. Add facility
+   3. Update facility
+   4. Delete facility
+   5. List activity types
+   6. Add activity type
+   7. Update activity type
+   8. Delete activity type
+   0. Back
+  Choose an option: 4
+  Facility ID: 9999
+  [Not found] Facility with ID 9999 was not found.
+
+--- Facilities and activity types (FR1) ---
+   1. List facilities
+   2. Add facility
+   3. Update facility
+   4. Delete facility
+   5. List activity types
+   6. Add activity type
+   7. Update activity type
+   8. Delete activity type
+   0. Back
+  Choose an option: 4
+  Facility ID: 1
+  [In use] Facility CHN-PLT has activity records, targets or initiatives and cannot be deleted. Mark it inactive instead.
+
+--- Facilities and activity types (FR1) ---
+   1. List facilities
+   2. Add facility
+   3. Update facility
+   4. Delete facility
+   5. List activity types
+   6. Add activity type
+   7. Update activity type
+   8. Delete activity type
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 2
+
+--- Emission factors by year (FR2) ---
+   1. List all factors
+   2. List factors for one year
+   3. Add factor
+   4. Update factor value / source
+   5. Delete factor
+   6. Find factor for activity type and year
+   0. Back
+  Choose an option: 3
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: 1
+  Year: 2024
+  kg CO2e per unit: 0.7
+  Source: dup
+  [Duplicate] A 2024 factor for ELEC already exists. Update it instead.
+
+--- Emission factors by year (FR2) ---
+   1. List all factors
+   2. List factors for one year
+   3. Add factor
+   4. Update factor value / source
+   5. Delete factor
+   6. Find factor for activity type and year
+   0. Back
+  Choose an option: 3
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: abc
+  [Invalid input] Activity type ID must be a whole number, got 'abc'.
+
+--- Emission factors by year (FR2) ---
+   1. List all factors
+   2. List factors for one year
+   3. Add factor
+   4. Update factor value / source
+   5. Delete factor
+   6. Find factor for activity type and year
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 3
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 1
+  ID | Code    | Name                        | Type          | City      | Country | Active
+  ---+---------+-----------------------------+---------------+-----------+---------+-------
+   1 | CHN-PLT | Chennai Manufacturing Plant | Manufacturing | Chennai   | India   | Yes   
+   2 | PUN-WH  | Pune Warehouse              | Warehouse     | Pune      | India   | Yes   
+   3 | BLR-OFF | Bengaluru Tech Office       | Office        | Bengaluru | India   | Yes   
+   4 | MUM-DC  | Mumbai Data Centre          | Data Centre   | Mumbai    | India   | Yes   
+   5 | HYD-LAB | Hyderabad R&D Lab           | Laboratory    | Hyderabad | India   | Yes   
+  (5 rows)
+  Facility ID: 1
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: 1
+  Activity date (YYYY-MM-DD): 2030-01-01
+  Quantity: 5
+  Notes (optional): 
+  [Invalid input] Activity date cannot be in the future.
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 1
+  ID | Code    | Name                        | Type          | City      | Country | Active
+  ---+---------+-----------------------------+---------------+-----------+---------+-------
+   1 | CHN-PLT | Chennai Manufacturing Plant | Manufacturing | Chennai   | India   | Yes   
+   2 | PUN-WH  | Pune Warehouse              | Warehouse     | Pune      | India   | Yes   
+   3 | BLR-OFF | Bengaluru Tech Office       | Office        | Bengaluru | India   | Yes   
+   4 | MUM-DC  | Mumbai Data Centre          | Data Centre   | Mumbai    | India   | Yes   
+   5 | HYD-LAB | Hyderabad R&D Lab           | Laboratory    | Hyderabad | India   | Yes   
+  (5 rows)
+  Facility ID: 1
+  ID | Code   | Name                          | Unit  | Scope
+  ---+--------+-------------------------------+-------+------
+   1 | ELEC   | Grid electricity              | kWh   |     2
+   2 | DIESEL | Diesel (generators and fleet) | litre |     1
+   3 | NATGAS | Natural gas                   | m3    |     1
+   4 | LPG    | Liquefied petroleum gas       | kg    |     1
+   5 | AIR    | Business air travel           | pkm   |     3
+  (5 rows)
+  Activity type ID: 1
+  Activity date (YYYY-MM-DD): 2024-05-01
+  Quantity: -20
+  [Invalid input] Quantity must be greater than zero.
+
+--- Activity data and CO2e (FR3) ---
+   1. Log new activity (saved as Draft)
+   2. List all activity records
+   3. List records by status
+   4. View one record
+   5. Edit a Draft record (recalculates CO2e)
+   6. Delete a Draft record
+   7. Preview a CO2e calculation (not saved)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 5
+
+--- Reduction targets and initiatives (FR4) ---
+   1. List targets
+   2. Add target
+   3. Update target
+   4. Delete target
+   5. List initiatives
+   6. Add initiative with facilities (one transaction)
+   7. Show facilities of an initiative
+   8. Link a facility to an initiative
+   9. Unlink a facility from an initiative
+  10. Change initiative status
+  11. Delete initiative
+  12. Track progress against targets (R2)
+  13. Estimate saving of an initiative (optional extra)
+   0. Back
+  Choose an option: 2
+  Target name: Bad target
+  Facility ID (company-wide target) (blank = none): 
+  Baseline year: 2026
+  Target year: 2024
+  Reduction % (e.g. 20): 10
+  [BR3] Baseline year 2026 must be earlier than target year 2024 (BR3).
+
+--- Reduction targets and initiatives (FR4) ---
+   1. List targets
+   2. Add target
+   3. Update target
+   4. Delete target
+   5. List initiatives
+   6. Add initiative with facilities (one transaction)
+   7. Show facilities of an initiative
+   8. Link a facility to an initiative
+   9. Unlink a facility from an initiative
+  10. Change initiative status
+  11. Delete initiative
+  12. Track progress against targets (R2)
+  13. Estimate saving of an initiative (optional extra)
+   0. Back
+  Choose an option: 2
+  Target name: X
+  Facility ID (company-wide target) (blank = none): 
+  Baseline year: 2024
+  Target year: 2026
+  Reduction % (e.g. 20): 250
+  [Invalid input] Reduction % must be at most 100.
+
+--- Reduction targets and initiatives (FR4) ---
+   1. List targets
+   2. Add target
+   3. Update target
+   4. Delete target
+   5. List initiatives
+   6. Add initiative with facilities (one transaction)
+   7. Show facilities of an initiative
+   8. Link a facility to an initiative
+   9. Unlink a facility from an initiative
+  10. Change initiative status
+  11. Delete initiative
+  12. Track progress against targets (R2)
+  13. Estimate saving of an initiative (optional extra)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 4
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 4
+  Record ID: 1
+  [Not allowed] clerk.anita is a DATA_ENTRY_CLERK; only a VERIFIER can verify or return entries.
+
+--- Verification workflow (FR5)  Draft -> Submitted -> Verified ---
+   1. List Draft records
+   2. Submit a Draft record for verification
+   3. List records waiting for verification
+   4. Verify a submitted record (VERIFIER only)
+   5. Return a submitted record to Draft (VERIFIER only)
+   6. View a verified entry as reported (BR2)
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 6
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 1
+  Year (blank = all years): 20x5
+  [Invalid input] Year must be a whole number, got '20x5'.
+
+--- Reports (verified entries only) ---
+   1. R1 Emissions per facility per quarter
+   2. R2 Progress against each target
+   3. R3 Five biggest emission sources
+   0. Back
+  Choose an option: 0
+
+================================================================
+ MAIN MENU            logged in as clerk.anita (DATA_ENTRY_CLERK)
+================================================================
+  1. Facilities and activity types        (FR1)
+  2. Emission factors by year             (FR2)
+  3. Activity data and CO2e               (FR3)
+  4. Verification workflow                (FR5)
+  5. Reduction targets and initiatives    (FR4)
+  6. Reports                              (R1-R3)
+  7. Activity log (MongoDB)
+  8. Switch user
+  0. Exit
+  Choose an option: 0
+
+Goodbye.

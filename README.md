@@ -57,7 +57,6 @@ I built a menu-driven console application that keeps all of this in one database
 
 ## ER diagram
 
-GitHub draws this diagram automatically from the code below.
 <img width="1448" height="1086" alt="Carbon Footprint and ESG Reporting ER Diagram" src="https://github.com/user-attachments/assets/1ba627a4-d9de-4369-a45a-76f203e824f2" />
 
 ### About the database
